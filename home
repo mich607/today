@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Assignments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>KAMIKAZE CARS ASSIGNMENTS</h1>
+
+        <button onclick="location.href='assignment1/index.html'">Assignment 1</button>
+        <button onclick="location.href='assignment2/index.html'">Assignment 2</button>
+        <button onclick="location.href='assignment3/index.html'">Assignment 3</button>
+    </div>
+
+</body>
+</html>
